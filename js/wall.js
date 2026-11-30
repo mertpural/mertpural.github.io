@@ -1,7 +1,7 @@
 /* Not duvari: soldaki renkli kagitlardan birini duvara surukle, yaz, yapistir.
-   Notlar Supabase'de (mert-portfolio / notes) durur. Anahtar herkese aciktir;
+   Notlar Supabase'de (maydey / notes) durur. Anahtar herkese aciktir;
    tablo kurallari yalnizca okumaya ve not eklemeye izin verir. */
-const URL_='https://shiykssegogufypnprfw.supabase.co/rest/v1/notes',KEY='sb_publishable_uMZ8iXPpRP9Awo8kpGcq3w_dooLrhmX';
+const URL_='https://ufjicsjuogztvbemxdox.supabase.co/rest/v1/notes',KEY='sb_publishable_QQxQtPFqJyVXCAawXvMOxQ_ABRUXfPW';
 const COLORS=['yellow','pink','blue','green'];
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const hash=n=>{let h=2166136261;for(const c of String(n)){h^=c.charCodeAt(0);h=Math.imul(h,16777619);}return(h>>>0)/4294967296;};

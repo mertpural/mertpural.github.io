@@ -36,7 +36,7 @@ Deneme adresleri: `?hour=22`, `?lang=en`, `?hot=monitor`, `?panel=projects`, `?w
 
 ## Ziyaretçi notları
 
-Duvardaki post-it'lere tıklayan ziyaretçi not duvarına geçer: soldaki renkli kâğıtlardan birini duvara sürükler, notunu yazar (ad isteğe bağlı) ve "Yapıştır"a basar; not bıraktığı yerde kalır. Notlar Supabase'deki `mert-portfolio` projesinde, `notes` tablosunda durur.
+Duvardaki post-it'lere tıklayan ziyaretçi not duvarına geçer: soldaki renkli kâğıtlardan birini duvara sürükler, notunu yazar (ad isteğe bağlı) ve "Yapıştır"a basar; not bıraktığı yerde kalır. Notlar Supabase'deki `maydey` projesinde (Frankfurt), `notes` tablosunda durur.
 
 - Yeni not hemen duvarda görünür (onay yok). Bir notu kaldırmak için Supabase → Table Editor → `notes` → satırı sil ya da `approved` kutusunun işaretini kaldır.
 - Sitedeki anahtar herkese açık (publishable) anahtardır; tablo kuralları yalnızca okumaya ve not eklemeye izin verir.
